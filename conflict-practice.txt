@@ -1,1 +1,1 @@
-Git is a powerful tool for managing source code changes.
+Git is a distributed version control system and a powerful tool for managing source code changes.
